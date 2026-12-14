@@ -23,7 +23,7 @@ Install-Module PwrSearch
 From source (contributors):
 
 ```powershell
-git clone https://github.com/ocalvo/PwrSearch.git
+git clone https://github.com/shoji-labs/PwrSearch.git
 cd PwrSearch
 .\build.ps1                          # dotnet build + copy SearchDir.dll next to the psm1
 Import-Module .\PwrSearch.psd1
