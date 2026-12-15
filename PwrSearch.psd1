@@ -34,7 +34,7 @@ VariablesToExport = @()
 
 AliasesToExport = 'go'
 
-FileList = 'CLAUDE.md', 'README.md', 'SearchDir.dll'
+FileList = 'README.md', 'SearchDir.dll'
 
 PrivateData = @{
 
