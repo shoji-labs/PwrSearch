@@ -2,6 +2,8 @@
 
 Fast directory search and navigation for PowerShell, powered by a native `Search-Directory` cmdlet written in C#.
 
+**Documentation:** [shoji-labs.github.io/docs/pwrsearch](https://shoji-labs.github.io/docs/pwrsearch/). `Get-Help <command> -Online` opens a command's page.
+
 Built for very large source trees (Windows Source Code, Chromium, monorepos) where `Get-ChildItem -Recurse` is too slow. Search a quarter-million-file tree and jump to the match in a single command.
 
 ## Features

@@ -4,7 +4,7 @@ using System.Management.Automation;
 
 namespace PwrSearch
 {
-    [Cmdlet(VerbsCommon.Get, "RepoRoot")]
+    [Cmdlet(VerbsCommon.Get, "RepoRoot", HelpUri = "https://shoji-labs.github.io/docs/pwrsearch/get-reporoot")]
     [OutputType(typeof(string))]
     public class GetRepoRoot : PSCmdlet
     {
