@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Releases are automated by [release-please](https://github.com/googleapis/release-please)
 from [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [1.2.2](https://github.com/shoji-labs/PwrSearch/compare/v1.2.1...v1.2.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* import on a machine that has no PowerShell profile file yet ([#5](https://github.com/shoji-labs/PwrSearch/issues/5)) ([f0b1172](https://github.com/shoji-labs/PwrSearch/commit/f0b11720b5ed9fed5d820ff8011f4b14ce346a95))
+* open each command's docs page from Get-Help -Online ([#3](https://github.com/shoji-labs/PwrSearch/issues/3)) ([25d616d](https://github.com/shoji-labs/PwrSearch/commit/25d616d4c41f0852dbf92f84432bf234b38e2dac))
+
 ## [1.2.1](https://github.com/shoji-labs/PwrSearch/compare/v1.2.0...v1.2.1) (2026-12-14)
 
 
