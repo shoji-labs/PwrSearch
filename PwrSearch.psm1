@@ -90,7 +90,8 @@ if ($IsWindows -or $null -eq $IsWindows)
     $go_locations['src']     = 'C:\src'
     $go_locations['bin']     = 'C:\bin'
 }
-$go_locations['scripts'] = (Get-Item $profile).Directory.FullName
+# Split-Path, not Get-Item: on a new machine the profile file does not exist yet.
+$go_locations['scripts'] = Split-Path $PROFILE -Parent
 
 Set-Alias go Switch-Location
 
