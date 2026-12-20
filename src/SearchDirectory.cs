@@ -6,7 +6,7 @@ using System.Text.RegularExpressions;
 
 namespace PwrSearch
 {
-    [Cmdlet(VerbsCommon.Search, "Directory")]
+    [Cmdlet(VerbsCommon.Search, "Directory", HelpUri = "https://shoji-labs.github.io/docs/pwrsearch/search-directory")]
     public class SearchDirectory : Cmdlet
     {
         [Parameter(Mandatory = true)]

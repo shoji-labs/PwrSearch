@@ -2,7 +2,7 @@
 # Directory search from the repo root (or cwd if there is no repo).
 function sd
 {
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrsearch/sd')]
     param(
         [Parameter(Mandatory = $true, Position = 0)]
         [string] $Pattern,
@@ -64,7 +64,7 @@ if ($null -eq $global:go_locations)
 
 function Switch-Location
 {
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrsearch/switch-location')]
     param([string] $Name)
 
     Write-Verbose "Switch-Location: navigating to '$Name'"
